@@ -6,5 +6,11 @@
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
     <color name="background">#FFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <!-- Warning color -->
+    <color name="colorWarning">#FF9800</color>
+
 
 </resources>

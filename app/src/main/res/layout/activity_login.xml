@@ -73,35 +73,6 @@
                         android:layout_height="wrap_content"/>
                 </com.google.android.material.textfield.TextInputLayout>
 
-                <!-- Role -->
-                <TextView
-                    android:text="Login as"
-                    android:textStyle="bold"
-                    android:layout_marginTop="16dp"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
-
-                <RadioGroup
-                    android:id="@+id/rg_role"
-                    android:orientation="horizontal"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content">
-
-                    <RadioButton
-                        android:id="@+id/rb_supervisor"
-                        android:text="Supervisor"
-                        android:layout_weight="1"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"/>
-
-                    <RadioButton
-                        android:id="@+id/rb_employee"
-                        android:text="Employee"
-                        android:layout_weight="1"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"/>
-                </RadioGroup>
-
                 <!-- Login Button -->
                 <Button
                     android:id="@+id/btn_login"
